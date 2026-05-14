@@ -1,0 +1,11 @@
+Name:NOMBRE_HUNTER
+Class:Hunter
+Race:Elf
+Lvl:3
+HP:100
+ATK:10
+ARM:5
+SPD:12
+RES:8
+MAG:0
+Owner:Player
